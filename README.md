@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=my_gpt&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Plan%20first.%20Then%20write.&descAlignY=60&descSize=20" alt="my_gpt" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=MyGPT&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Plan%20first.%20Then%20write.&descAlignY=60&descSize=20" alt="MyGPT" width="100%"/>
 
 **A two-stage language model: a _Planner_ sketches the idea as discrete codes, and a byte-level _Realizer_ writes the text.**
 
@@ -276,7 +276,7 @@ Reports how well each part is doing:
 ## 📁 Project layout
 
 ```text
-my_gpt/
+MyGPT/
 ├── 📄 config.py          # all hyperparameters (Cfg dataclass)
 ├── 🧠 models.py          # EncoderE, PlannerA, RealizerB, VectorQuantEMA
 ├── 🔁 train.py           # CLI entry point: stage orchestration
